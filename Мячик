@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Стихотворение: Мячик</title>
+  <style>
+    body {
+      background: linear-gradient(to bottom, #fceabb, #f8b500);
+      font-family: 'Comic Sans MS', cursive, sans-serif;
+      text-align: center;
+      padding: 50px;
+      color: #333;
+    }
+    h1 {
+      font-size: 3em;
+      color: #ff4d4d;
+    }
+    .poem {
+      font-size: 1.5em;
+      line-height: 1.6;
+      margin-top: 30px;
+      white-space: pre-line;
+    }
+    .ball {
+      margin-top: 40px;
+      animation: bounce 2s infinite;
+    }
+    @keyframes bounce {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-30px); }
+    }
+  </style>
+</head>
+<body>
+  <h1>МЯЧИК</h1>
+  <div class="poem">
+    Мой веселый мячик<br>
+    Прыгает и скачет:<br>
+    Прыг-скок — в уголок,<br>
+    А потом обратно.<br>
+    Вот как мы вечерок<br>
+    Провели приятно!
+  </div>
+  <div class="ball">⚽</div>
+</body>
+</html>
